@@ -14,8 +14,14 @@ Member:小组全体成员
 + 可以设置键盘整体音高
 + 输入相应格式的曲谱，虚拟钢琴可以自动演奏该曲谱
 + 音游模块
++ 支持多平台（在 Linux 平台开发）
 
 ## NABCD 分析
+### Need
+### Approach
+### Benefit
+### Competitors
+### Delivery
 
 ## Mindmap
 
