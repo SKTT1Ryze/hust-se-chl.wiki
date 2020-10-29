@@ -46,8 +46,7 @@ Linux 用户中的音乐爱好者将会有一款支持原生 Linux 平台的 虚
 ```mermaid
 graph LR
 A[A] -->B(B)
-
 ```
 
-## 附图
-![first-meeting](https://github.com/SKTT1Ryze/hust-se-chl/blob/main/img/first_meeting.jpg)  
+## 附图 
+<img src="https://github.com/SKTT1Ryze/hust-se-chl/blob/main/img/first_meeting.jpg" width="50%"> 
